@@ -12,5 +12,6 @@ I’m learning Python not just as another programming language, but as a new ski
 
 ---
 
-**Author:** Ahmed Hassan Awan
+**Author:** Ahmed Hassan Awan 
+
 **Role:** Full Stack Developer
