@@ -38,11 +38,11 @@ price = 89.9
 # None
 
 
-name = "Ahmed"
-age = 19
-price = 99.4
-is_student = False
-a = None
+# name = "Ahmed"
+# age = 19
+# price = 99.4
+# is_student = False
+# a = None
 
 
 # print(name)
@@ -77,6 +77,38 @@ a = None
 # z=300
 # sum = y + z
 # print("The sum of y and z is :" , sum)
+
+
+
+
+# ✅ Legal Variable Names
+# name = "Ali"
+# age = 20
+# student_name = "Ahmed"
+# myAge = 25
+# age2 = 30
+# _name = "Ali"
+
+
+
+# ❌ Illegal Variable Names
+# 2age = 20
+# student-name = "Ali"
+# student name = "Ali"
+
+
+# my_name = "Ali"     # ✅
+# my_name2 = "Ahmed"  # ✅
+
+# 2name = "Ali"       # ❌
+# my-name = "Ali"     # ❌
+# my name = "Ali"     # ❌
+
+
+
+
+
+
 
 
 
@@ -123,8 +155,124 @@ a = None
 
 
 # logical Operators
-age = 19
+# age = 50
 
-print(age > 18 and age < 30) # dono coditions true honi chahiyen to true return karega
+# print(age > 18 and age < 30) # dono coditions true honi chahiyen to true return karega
 
-print(age > 18 or age < 30) # agar aik condition true ho to true return karega
+# print(age > 18 or age < 30) # agar aik condition true ho to true return karega
+
+
+
+# print(age > 18 and age < 30)
+# # print(age > 18 or age < 25)
+
+
+# a,b=1,"2"
+# print(a+b)
+# print(a)
+# print(b)
+
+# type converstion
+# a,b=1,"2"
+# c=int(b)
+# print(type(a))
+# print(type(b))
+# print(type(c))
+
+
+
+
+# input in python
+
+# name = input("Enter your name:")
+# print(name)
+
+
+# input may ham koi b value  lay gay wo automaticaly str may convert hoo jy gi
+
+# val = input("Enter your age:")
+# print(type(val) , val)
+
+
+
+# with out input is ki type float hy 
+# val = 55.5
+# print(type(val))
+
+
+
+
+
+# agar  user say number layna hay to int ka use kary gay 
+
+# val = int(input("Enter your age:"))
+# print(type(val))
+
+
+
+
+# agr  user say decimal   layna hay to float  ka use kary gay 
+
+# val = float(input("Enter your age:"))
+# print(type(val))
+
+
+
+
+# name = input("Enter your name:")
+# age = int(input("Enter your age:"))
+# marks = float(input("Enter your marks:"))
+
+
+
+# print("Welcom" , name)
+# print("age" , age)
+# print("marks" , marks)
+
+
+
+
+
+
+# practice question
+
+# val1 = int(input("enter val1:"))
+# val2 = int(input("enter val2:"))
+
+# result = val1 + val2
+
+# print("result" , result)
+
+
+
+# Math expressions: Unfamiliar operators
+
+# print(10/3) / — Normal Division   3.3333333333333335 
+# print(10//3) // — Floor Division  3
+# print(10%3)  Modulus / Remainder
+
+
+# Even/Odd check
+# number = 10
+# print(number % 2)
+# Agar remainder 0 hai → number even hai.
+
+
+# print(2 **3) ** — Power / Exponent
+
+
+
+# age = 12
+# age +=50
+
+# print(age)  62
+
+
+num = ((2 * 4) * 4) + 2
+# num =  (2 * 4) * 4 + 2
+print(num)
+
+
+
+
+
