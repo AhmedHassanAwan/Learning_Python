@@ -277,24 +277,209 @@ tup = (1,2,3, 2 ,4 , 2 , 44 , 6 , 7 , 7, 5,4 , 2 )
 # 1 palindorome
 
 
-str = ["m" , "a" , "m"]
+# str = ["m" , "a" , "m"]
 
-copy_str = str.copy()
+# copy_str = str.copy()
 
-copy_str.reverse()
+# copy_str.reverse()
 
-print(str)
-print(copy_str)
-
-
-
-
-if(str == copy_str):
-    print("Its is a Palindrome")
-else: 
-    print("Not palindrome")
+# print(str)
+# print(copy_str)
 
 
 
 
+# if(str == copy_str):
+#     print("Its is a Palindrome")
+# else: 
+#     print("Not palindrome")
 
+
+
+
+
+
+
+
+
+
+# # ============================================================
+# # Python List Practice
+# # ============================================================
+
+# fruit = ["apple", "mango", "banana"]
+
+# print(fruit)
+
+# # 1. append() → END mein add karta hai
+
+# fruit.append("orange")
+
+# # Result:
+# # ["apple", "mango", "banana", "orange"]
+
+
+# # ------------------------------------------------------------
+
+# # 2. pop() → END se remove karta hai
+
+# fruit.pop()
+
+# # Result:
+# # ["apple", "mango", "banana"]
+
+
+# # ------------------------------------------------------------
+
+# # 3. insert() → kisi bhi INDEX par add karta hai
+
+
+# # insert(index, value)
+
+# fruit.insert(0, "orange")     # index 0 = start/front
+
+# # Result:
+# # ["orange", "apple", "mango", "banana"]
+
+
+# fruit.insert(2, "grapes")     # index 2 par add
+
+# # Result:
+# # ["orange", "apple", "grapes", "mango", "banana"]
+
+
+# # ------------------------------------------------------------
+
+# # 4. remove() → VALUE ko remove karta hai
+# # Ismein INDEX nahi, VALUE deni hoti hai
+
+# fruit.remove("grapes")
+
+# # Result:
+# # ["orange", "apple", "mango", "banana"]
+
+
+# # ------------------------------------------------------------
+
+# # 5. del → INDEX se remove karta hai
+# # Ismein INDEX NUMBER dena hota hai
+
+# del fruit[0]
+
+# # index 0 wala item remove ho jayega
+
+
+# # Multiple items bhi delete kar sakte ho:
+# # del fruit[1:3]
+
+
+# # ------------------------------------------------------------
+
+# # 6. clear() → POORI LIST ko empty karta hai
+
+# fruit.clear()
+
+# print(fruit)
+
+# # Output:
+# # []
+
+# ============================================================
+# ⭐ LIST SLICING
+# ============================================================
+# Slicing ka matlab:
+# List mein se kuch values ka "piece" nikalna.
+#
+# Syntax:
+# list[start:end]
+#
+# IMPORTANT:
+# start → include hota hai ✅
+# end   → include NAHI hota ❌
+# ============================================================
+
+
+cities = [
+    "Atlanta",
+    "Baltimore",
+    "Chicago",
+    "Denver",
+    "Los Angeles",
+    "Seattle"
+]
+
+print(cities)
+
+
+# ============================================================
+# 1. [:4] → START se index 4 se pehle tak
+# ============================================================
+
+result = cities[:4]
+
+print(result)
+
+# Index:
+#   0          1           2         3          4          5
+#   ↓          ↓           ↓         ↓          ↓          ↓
+# Atlanta   Baltimore   Chicago   Denver   Los Angeles  Seattle
+#   ✅          ✅          ✅        ✅          ❌
+#
+# [:4] ka matlab:
+# "START se chalo aur index 4 par STOP karo"
+#
+# Output:
+# ['Atlanta', 'Baltimore', 'Chicago', 'Denver']
+
+
+# ============================================================
+# 2. [2:] → index 2 se START karo aur END tak jao
+# ============================================================
+
+result = cities[2:]
+
+print(result)
+
+# Index:
+#   0          1           2         3          4          5
+#   ↓          ↓           ↓         ↓          ↓          ↓
+# Atlanta   Baltimore   Chicago   Denver   Los Angeles  Seattle
+#                         ✅         ✅          ✅          ✅
+#
+# [2:] ka matlab:
+# "Index 2 se start karo aur END tak jao"
+#
+# Output:
+# ['Chicago', 'Denver', 'Los Angeles', 'Seattle']
+
+
+# ============================================================
+# 🧠 SLICING KA SHORTCUT
+# ============================================================
+
+# [:4]
+# ↑
+# Start nahi diya → START se shuru
+
+
+# [2:]
+#   ↑
+# End nahi diya → END tak jao
+
+
+# [1:4]
+#   ↑ ↑
+# start end
+#
+# Index 1 se start
+# Index 4 se pehle stop
+
+
+# ============================================================
+# ⭐ BAS YE YAAD RAKHO
+# ============================================================
+
+# [:4]    → START se 4 se pehle tak
+# [2:]    → 2 se END tak
+# [1:4]   → 1 se 4 se pehle tak
+# [:]     → POORI LIST
