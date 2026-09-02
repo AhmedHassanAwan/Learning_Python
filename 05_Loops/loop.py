@@ -1,7 +1,7 @@
 
 # # LOOPS IN PYTHON
 
-# print("loops")
+# print("loops in python")
 
 
 # # Loops ka use kisi code ko repeatedly execute karne ke liye hota hai.
@@ -170,6 +170,3 @@
 # while i >=1:
 #     print(i)
 #     i-=1
-
-
-
