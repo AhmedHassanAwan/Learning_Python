@@ -67,12 +67,13 @@ print('hello function')
 
 
 
+# def say_hello(**kwarge):
+#     for key, value in kwarge.items():
+#         print(f"{key} => {value}")
+# say_hello(name="ahmed" , age=19)
 
-# def pereson(*arg):
-#     for list in arg:
-#         print(list)
 
-# print("ali" , 20 , "karachi" , "pakistan")
+# using **kwargs is good when you dont know how many argument will pass
 
 
 
@@ -91,8 +92,6 @@ print('hello function')
 
 
 # Functions: Local vs. global variable
-
-
 
 # def my_fun():
 #     name = "ali" #local variable
@@ -133,3 +132,16 @@ print('hello function')
 # print("age" , age)
 
 
+
+
+
+
+#Recursion
+
+def recuriosn(n):
+    if n == 0: # base case
+        return
+    print(n)
+    recuriosn(n-1)
+
+recuriosn(6)

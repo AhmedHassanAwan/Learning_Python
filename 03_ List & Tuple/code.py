@@ -11,6 +11,8 @@
 # print(city_01 , city_02 , city_03)
 
 
+# List
+
 # cities = ["karachi", "Lahore", "islamabad"] 
 # print(cities[0])
 # print(cities[1])
@@ -239,6 +241,8 @@
 
 # Difference sirf brackets ka nahi hai — main difference ye hai ke Tuple ko create karne ke baad uski values change nahi kar sakte. List = Changeable ✅  ||  Tuple = Not Changeable ❌ or index b 0 say start hoty hay 
 # 3. Tuple mein different data types bhi rakh sakte ho
+
+
 # student = ("Ahmed", 19, 5.5, True)
 
 # print(student)
@@ -269,7 +273,7 @@
 # Tuple  Method
  
 tup = (1,2,3, 2 ,4 , 2 , 44 , 6 , 7 , 7, 5,4 , 2 )
-# print(tup.index(4))  # yaha indx pata kar rhy hay kay  kay is value ka kai index hy 
+# print(tup.index(4))  # yaha indx pata kar rhy hay kay   is value ka kai index hy 
 # print(tup.count(2))   ya ha par count hoo rh hay  kayya words kitny bar ay e.g 2 4 bar hay 
 
 
